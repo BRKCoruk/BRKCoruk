@@ -2,52 +2,42 @@
   <img src="./terminal.svg" alt="Linux Terminal Banner" width="100%" />
 </div>
 
----
+### About
 
-### 👨‍💻 Hakkımda
-<img align="right" width="28%" src="./mascot.jpg" alt="Johnny Silverhand Mascot" style="border-radius: 10px;" />
+Software Engineering student at **Ankara Yıldırım Beyazıt University (AYBU)** focused on **AI agent security**, **autonomous UAV software**, and **deterministic local-first tooling**.
 
-- 🎓 **Eğitim:** Ankara Yıldırım Beyazıt Üniversitesi — Yazılım Mühendisliği (1. Sınıf)
-- 🔐 **İlgi Alanları:** Siber Güvenlik (CTF, Tersine Mühendislik, Ağ Güvenliği), Bilgisayar Ağları ve Yerel LLM İş Akışları
-- 💻 **Odak:** C ve Python ile temel algoritma ve sistem programlama pratikleri geliştiriyor, sanallaştırılmış ağ laboratuvarlarında paket analizi yapıyorum.
-- 🐧 **Ortam:** Dual-boot Ubuntu Linux & Windows
-
-<br clear="right"/>
+- Building runtime security controls for AI agents and Model Context Protocol (MCP) servers
+- Developing MAVLink-based ground control, computer vision tracking, and SITL-validated UAV guidance systems
+- Practicing cybersecurity, networking, and Linux system fundamentals (dual-boot Ubuntu & Windows / WSL2)
 
 ---
 
-### 🛠️ Teknolojiler ve Araçlar
+### Featured Projects
+
+| Project | Domain | Highlights |
+| :--- | :--- | :--- |
+| **[intentguard](https://github.com/BRKCoruk/intentguard)** ([PyPI](https://pypi.org/project/intentguard-mcp/)) | AI Agent & MCP Security | Deterministic local runtime security proxy and taint engine for MCP servers (`stdio`, Streamable HTTP, Legacy SSE) with SHA-256 hash-chained audit logs, HITL approvals, and CI security gates. |
+| **[mini-gcs](https://github.com/BRKCoruk/mini-gcs)** | Autonomous UAV / GCS | Modular Ground Control Station with `pymavlink` ArduPilot SITL validation, OpenCV target tracking, visual servoing guidance, SVG artificial horizon (PFD), offline map tile cache, and CSV flight replay. |
+| **[sme-ai-automation-portfolio](https://github.com/BRKCoruk/sme-ai-automation-portfolio)** | HITL AI Workflows | Low-risk, human-in-the-loop workflow automation demos built with n8n, FastAPI, strict Pydantic validation, and pluggable Ollama / OpenAI / Gemini backends. |
+
+---
+
+### Tech Stack
+
+**Languages & Frameworks:** Python, C, FastAPI, Pydantic, OpenCV, pytest  
+**Security & Networking:** MCP Security, Taint Tracking, Wireshark, Linux / Ubuntu, WSL2, Docker  
+**UAV & Automation:** MAVLink (`pymavlink`), ArduPilot SITL, n8n, Git / GitHub Actions
+
+---
+
+### Links
 
 <div align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="145" src="https://github-readme-stats.vercel.app/api?username=BRKCoruk&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9&border_color=30363d" />
-  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BRKCoruk&layout=compact&bg_color=0d1117&title_color=10b981&text_color=c9d1d9&border_color=30363d" />
+  <a href="https://pypi.org/project/intentguard-mcp/"><img src="https://img.shields.io/badge/PyPI-intentguard--mcp-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI" /></a>
+  <a href="https://tryhackme.com/p/raptorjet06"><img src="https://img.shields.io/badge/TryHackMe-raptorjet06-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" /></a>
 </div>
 
 ---
-
-### 🛡️ TryHackMe & İstatistikler
-
-<div align="center">
-  <a href="https://tryhackme.com/p/raptorjet06" target="_blank">
-    <img src="https://img.shields.io/badge/TryHackMe-raptorjet06-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe Profile" />
-  </a>
-</div>
-
----
-
-### 🐍 Contribution Snake
 
 <div align="center">
   <picture>
